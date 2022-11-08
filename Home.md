@@ -1,1 +1,7 @@
-Welcome
+## Bayesian Optimisation Code (bayesOpt) User Notes (Release 1.0)
+
+The MATLAB package bayesOpt has been written to implement a Bayesian Optimisation (BO) [i, ii, iii, iv] strategy for the global optimisation of an expensive and multi-extremal, and potentially unknown, objective function under a limited budget - typically a maximum number of function evaluations. BO is a black-box, derivative free method. The fundamental underlying concept is that every observation collected by querying the objective function can add to the knowledge about it. This improved knowledge can be subsequently used to determine the location of the next sample, or query, while dealing with the well-known exploration-exploitation dilemma.
+
+Exploration refers to selecting a new query location in areas where the uncertainty about the objective function is large, but there is potential to improve on the current best-known solution. In contrast, exploitation refers to choosing a location close to the current optimal solution. Thus, exploration and exploitation represent two different types of searches: global and local respectively. In other settings, such as evolutionary and metaheuristic approaches, exploration and exploitation are also known as diversification and intensification [v].
+
+Although we refer to bayesOpt as a package, we do not mean this in the sense of a named space as implied in MATLAB documentation, rather as a collection of related classes. The concept is the user need only interface with the master process, the bayesOpt class. All the complexity of the underlying algorithm is hidden from the user. The various options for acquisition functions and surrogate models are configured at runtime.
